@@ -1,4 +1,4 @@
-const CACHE='salavat-bahcesi-mobile-31';
+const CACHE='salavat-bahcesi-mobile-32';
 const AUDIO_CACHE='salavat-quran-audio-v2';
 const ASSETS=['./','./index.html','./native.js?v=android-1','./audio-map.js','./audio/001-new1.mp3','./audio.js?v=ios-1','./esma-data.js','./mawlid.js?v=mevlid-3','./qada-core.js?v=2','./qada.js?v=2','./ashab.js?v=2','./ashab.css?v=1','./ehli-beyt.html','./devotions.js?v=ashab-1','./devotions.css?v=qada-2','./quran-data.js','./quran.js?v=sections-1','./offline-package.js','./quran-audio-manifest.js','./quran-timings.js','./quran-sync.js','./quran-follow.css','./navigation.js?v=ashab-1','./bootstrap.js','./app-core.js','./app-mobile.js','./privacy-ui.js','./gizlilik.html','./destek.html','./amiri-license.txt','./third-party-notices.txt','./quran-text-license.txt','./manifest.webmanifest','./icons/icon-192.png','./icons/icon-512.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)));self.skipWaiting()});
